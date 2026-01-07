@@ -1,0 +1,6 @@
+path: E:\WHU\YOLO_Project\dataset
+train: images\train
+val: images\val
+
+nc: 2
+names: ['person','car']
